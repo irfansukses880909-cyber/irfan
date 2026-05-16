@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Irfan Miftahudin | Pelaksana Lapangan Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #4F46E5, #9333EA);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .transition-all { transition-duration: 300ms; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+    <!-- Navigasi -->
+    <nav class="fixed top-0 w-full z-50 glass-effect border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0">
+                    <span class="text-2xl font-bold gradient-text">Irfan Miftahudin.</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="hover:text-indigo-600 px-3 py-2 font-medium transition-colors">Beranda</a>
+                        <a href="#skills" class="hover:text-indigo-600 px-3 py-2 font-medium transition-colors">Keahlian</a>
+                        <a href="#projects" class="hover:text-indigo-600 px-3 py-2 font-medium transition-colors">Pengalaman</a>
+                        <a href="#contact" class="bg-indigo-600 text-white px-5 py-2 rounded-full hover:bg-indigo-700 transition-all shadow-md">Hubungi Saya</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-slate-600 hover:text-indigo-600 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 py-4 space-y-2">
+            <a href="#home" class="block px-3 py-2 rounded-md hover:bg-slate-100">Home</a>
+            <a href="#skills" class="block px-3 py-2 rounded-md hover:bg-slate-100">Keahlian</a>
+            <a href="#projects" class="block px-3 py-2 rounded-md hover:bg-slate-100">Proyek</a>
+            <a href="#contact" class="block px-3 py-2 text-indigo-600 font-bold">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1 text-center md:text-left">
+                <h2 class="text-indigo-600 font-semibold tracking-wide uppercase mb-2">Profesional Lapangan</h2>
+                <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6 leading-tight">
+                    Profesional <span class="gradient-text">Pelaksana Lapangan</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-xl">
+                    Berpengalaman dalam mengelola operasional harian proyek, koordinasi intensif tenaga kerja, serta eksekusi teknis berdasarkan gambar kerja AutoCAD dan SketchUp.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <a href="#projects" class="bg-indigo-600 text-white px-8 py-3 rounded-xl hover:bg-indigo-700 transition-all shadow-lg font-semibold">Lihat Pengalaman</a>
+                    <a href="https://wa.me/6285731346423" target="_blank" class="border-2 border-slate-200 text-slate-700 px-8 py-3 rounded-xl hover:bg-slate-100 transition-all font-semibold">WhatsApp Sekarang</a>
+                </div>
+            </div>
+            <div class="flex-1 relative">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full mx-auto overflow-hidden border-8 border-white shadow-2xl flex items-center justify-center bg-slate-100">
+                    <img src="11.jpg" alt="Irfan Miftahudin" class="w-full h-full object-cover" onerror="this.src='https://ui-avatars.com/api/?name=Irfan+Miftahudin&background=4F46E5&color=fff&size=512'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section id="skills" class="py-20 bg-white border-y border-slate-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Kompetensi Utama</h2>
+                <div class="w-20 h-1.5 bg-indigo-600 mx-auto rounded-full"></div>
+                <p class="mt-6 text-slate-600 max-w-2xl mx-auto">Kombinasi keahlian operasional lokasi dengan pemahaman teknis desain bangunan.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- AutoCAD -->
+                <div class="p-6 bg-slate-50 rounded-2xl text-center hover:shadow-md transition-shadow border border-slate-100">
+                    <div class="w-16 h-16 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-pencil-ruler text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold">AutoCAD</h3>
+                    <p class="text-xs text-slate-500 mt-2">Penerapan Detail Gambar di Lapangan</p>
+                </div>
+                <!-- SketchUp -->
+                <div class="p-6 bg-slate-50 rounded-2xl text-center hover:shadow-md transition-shadow border border-slate-100">
+                    <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-cube text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold">SketchUp</h3>
+                    <p class="text-xs text-slate-500 mt-2">Visualisasi dan Tahapan Pembangunan</p>
+                </div>
+                <!-- Pelaksana Lapangan -->
+                <div class="p-6 bg-slate-50 rounded-2xl text-center hover:shadow-md transition-shadow border border-slate-100">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users-cog text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold">Pelaksana</h3>
+                    <p class="text-xs text-slate-500 mt-2">Koordinasi Tukang dan Eksekusi Proyek</p>
+                </div>
+                <!-- K3 -->
+                <div class="p-6 bg-slate-50 rounded-2xl text-center hover:shadow-md transition-shadow border border-slate-100">
+                    <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-hard-hat text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold">K3 Konstruksi</h3>
+                    <p class="text-xs text-slate-500 mt-2">Kedisiplinan Keselamatan Kerja</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengalaman Proyek -->
+    <section id="projects" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2">Riwayat Proyek</h2>
+                    <p class="text-slate-600">Fokus pelaksanaan operasional di berbagai tipe konstruksi.</p>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Proyek 1: Infrastruktur -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100">
+                    <div class="relative overflow-hidden h-40 bg-slate-200">
+                        <img src="https://placehold.co/600x400/4F46E5/white?text=Infrastruktur" alt="Proyek Infrastruktur" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-bold text-indigo-600 uppercase">Infrastruktur</span>
+                        <h3 class="text-lg font-bold mt-1 mb-2">Rehabilitasi Jalan</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">Pelaksana operasional untuk pengaspalan dan drainase jalan.</p>
+                    </div>
+                </div>
+
+                <!-- Proyek 2: Baja -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100">
+                    <div class="relative overflow-hidden h-40 bg-slate-200">
+                        <img src="https://placehold.co/600x400/1e293b/white?text=Struktur+Baja" alt="Konstruksi Baja" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-bold text-blue-600 uppercase">Konstruksi Baja</span>
+                        <h3 class="text-lg font-bold mt-1 mb-2">Erection Rangka Baja</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">Eksekusi perakitan baja berdasarkan shop drawing teknis.</p>
+                    </div>
+                </div>
+
+                <!-- Proyek 3: Gedung -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100">
+                    <div class="relative overflow-hidden h-40 bg-slate-200">
+                        <img src="https://placehold.co/600x400/9333EA/white?text=Gedung" alt="Bangunan Gedung" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-bold text-purple-600 uppercase">Bangunan Gedung</span>
+                        <h3 class="text-lg font-bold mt-1 mb-2">Pembangunan Ruko</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">Pelaksana utama untuk pengerjaan struktur dan finishing gedung.</p>
+                    </div>
+                </div>
+
+                <!-- Proyek 4: Hunian -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100">
+                    <div class="relative overflow-hidden h-40">
+                        <img src="11.jpg" alt="Rumah Hunian" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/10b981/white?text=Rumah+Pribadi'">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-bold text-emerald-600 uppercase">Rumah Hunian</span>
+                        <h3 class="text-lg font-bold mt-1 mb-2">Hunian Pribadi</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">Pelaksana lapangan untuk proyek rumah tinggal eksklusif.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="contact" class="py-20 bg-indigo-600">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Hubungi Saya</h2>
+                <p class="text-indigo-100 text-lg">Siap berkolaborasi untuk kelancaran proyek Anda di lapangan.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 items-start">
+                <!-- Info Kontak Kiri -->
+                <div class="space-y-6">
+                    <div class="bg-white/10 p-6 rounded-2xl border border-white/20 backdrop-blur-sm text-white">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-white text-indigo-600 rounded-xl flex items-center justify-center text-xl shrink-0">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-indigo-200">Email Utama</p>
+                                <p class="font-bold text-xs sm:text-base">irfansukses880909@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/6285731346423" target="_blank" class="block bg-white/10 p-6 rounded-2xl border border-white/20 backdrop-blur-sm text-white hover:bg-white/20 transition-all">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-white text-indigo-600 rounded-xl flex items-center justify-center text-xl shrink-0">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-indigo-200">WhatsApp</p>
+                                <p class="font-bold">0857-3134-6423</p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <div class="bg-white/10 p-6 rounded-2xl border border-white/20 backdrop-blur-sm text-white">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-white text-indigo-600 rounded-xl flex items-center justify-center text-xl shrink-0">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-indigo-200">Domisili</p>
+                                <p class="font-bold">Ciamis, Jawa Barat</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulir Kanan -->
+                <div class="md:col-span-2 bg-white p-8 rounded-3xl shadow-2xl">
+                    <form id="contactForm" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-slate-700">Nama Lengkap</label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400">
+                                    <i class="fas fa-user text-xs"></i>
+                                </span>
+                                <input type="text" required class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-indigo-600 outline-none transition-all" placeholder="Nama Anda">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-slate-700">Email Pekerjaan</label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400">
+                                    <i class="fas fa-paper-plane text-xs"></i>
+                                </span>
+                                <input type="email" required class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-indigo-600 outline-none transition-all" placeholder="email@perusahaan.com">
+                            </div>
+                        </div>
+                        <div class="md:col-span-2 space-y-2">
+                            <label class="text-sm font-bold text-slate-700">Pesan / Detail Proyek</label>
+                            <textarea rows="4" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-indigo-600 outline-none transition-all" placeholder="Jelaskan kebutuhan operasional lapangan Anda..."></textarea>
+                        </div>
+                        <div class="md:col-span-2">
+                            <button type="submit" class="w-full bg-indigo-600 text-white font-bold py-4 rounded-xl hover:bg-indigo-700 transition-all shadow-lg flex items-center justify-center gap-2">
+                                <span>Kirim Permintaan</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <div id="formSuccess" class="hidden mt-4 p-4 bg-green-100 text-green-700 rounded-xl text-center font-medium">
+                        <i class="fas fa-check-circle mr-2"></i> Terima kasih! Pesan Anda telah diterima.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div>
+                <span class="text-2xl font-bold gradient-text">Irfan Miftahudin.</span>
+                <p class="text-slate-500 mt-2">© 2024 Portofolio Pelaksana Lapangan.</p>
+                <p class="text-xs text-slate-400">irfansukses880909@gmail.com | 0857-3134-6423</p>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="text-slate-400 hover:text-indigo-600 transition-colors text-xl" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="text-slate-400 hover:text-indigo-600 transition-colors text-xl" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/6285731346423" target="_blank" class="text-slate-400 hover:text-indigo-600 transition-colors text-xl" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const successMsg = document.getElementById('formSuccess');
+            btn.disabled = true;
+            btn.innerHTML = 'Sedang Mengirim...';
+            setTimeout(() => {
+                this.reset();
+                btn.disabled = false;
+                btn.innerHTML = 'Kirim Permintaan <i class="fas fa-arrow-right ml-2"></i>';
+                successMsg.classList.remove('hidden');
+                setTimeout(() => successMsg.classList.add('hidden'), 5000);
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
